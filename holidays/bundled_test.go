@@ -10,7 +10,7 @@ func TestLoadData(t *testing.T) {
 		t.Error(err)
 	}
 
-	if len(events) != 75 {
+	if len(events) != 149 {
 		t.Error(len(events))
 	}
 }

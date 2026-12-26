@@ -30,6 +30,7 @@ func main(){
 ## Features
 > [假期政策查询](http://www.gov.cn/zhengce/zuixin.htm)
 - [x] bundled data
+  - support [2027](https://www.gov.cn/zhengce/content/202611/content_7085101.htm)
   - support 2026
   - support 2025
   - support 2024
